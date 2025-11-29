@@ -132,7 +132,3 @@ src/
 - Pack-list generator
 - Trip itinerary builder
 
-## License
-
-MIT
-
